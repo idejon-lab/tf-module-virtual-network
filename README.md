@@ -2,7 +2,7 @@
 
 A VNet and its tightly coupled subnets. Peering, NSGs, routes, and DNS are composed by the caller. Default Azure outbound access is disabled; callers must supply explicit egress.
 
-Status: initial development release. An authenticated example plan passed on 2026-11-29 with provider auto-registration disabled. No example apply has been performed; live deployment acceptance remains pending.
+Status: source update published to `main` on 2026-12-03. An authenticated example plan passed on 2026-11-29 with provider auto-registration disabled; no example apply has been performed. Existing `v0.1.0` identifies the previously tagged source; current `main` changes are untagged and are not a release pin.
 
 Inputs and outputs: [generated reference](README-module.md).
 
